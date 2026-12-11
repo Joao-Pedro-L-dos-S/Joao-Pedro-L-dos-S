@@ -24,7 +24,11 @@ Sou **João Pedro**, desenvolvedor e pesquisador apaixonado por **computação c
 
 ## 🎯 Sobre Mim
 
-Atualmente faço Iniciação Científica em machine learning quântico pela SENAC, tenho mais de 5 anos de experiência com computação científica, com python sendo a linguagem de maior uso,  estou me aventurando em machine learning com Julia para aplicações em dados astroquímicos e em otimização quântica. sou formado em Analise de Sistemas pelo SENAC, faço um tecnólogo em Banco de Dados também pelo SENAC e um técnico em Inteligência Artificial pelo IFNMG, às vezes participo de algumas competições de ML, sou entusiasta de tecnologias alternativas (meu computador atual é um workstation dual CPU) e estou construindo um repertório acadêmico para entrar futuramente no mestrado e doutorado em computação científica.
+Sou desenvolvedor e pesquisador com mais de **5 anos de experiência em computação científica**, tendo **Python** como principal ferramenta. Atualmente, exploro **Machine Learning com Julia** aplicado a dados astroquímicos e otimização quântica, construindo base para o mestrado e doutorado na área.
+
+* 🎓 **Formação:** Bacharelando em Ciência de Dados (UFMT), Tecnólogo em Banco de Dados (SENAC) e Técnico em Inteligência Artificial (IFNMG). Formado em Análise e Desenvolvimento de Sistemas (SENAC).
+* 🔬 **Pesquisa:** 4 anos de Iniciação Científica nas áreas de **Astroquímica Computacional** e **IA aplicada à Medicina**.
+* 🏆 **Competições & Hardware:** Participante ocasional de competições de ML e Data Science (Kaggle/Zindi) e entusiasta de arquiteturas alternativas (operando atualmente em uma *workstation dual CPU*).
 
 **📍 Localização:** Goiânia - GO - Brasil
 
@@ -32,27 +36,51 @@ Atualmente faço Iniciação Científica em machine learning quântico pela SENA
 
 ## 🛠️ Tecnologias & Habilidades
 
-### 💻 Linguagens de Programação
+### 💻 Linguagens de Programação & Consulta
 
 <div>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Julia](https://img.shields.io/badge/Julia-9558B2?style=flat&logo=julia&logoColor=white)
 ![Fortran](https://img.shields.io/badge/Fortran-734F96?style=flat&logo=fortran&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 
 </div>
 
-### 🔬 Computação Científica & Machine Learning
+### 🧠 Machine Learning, Deep Learning & Visão Computacional
 
 <div>
 
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37726?style=flat&logo=jupyter&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 
+</div>
+
+### 🔬 Computação Científica & Análise de Dados
+
+<div>
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white)
+![SymPy](https://img.shields.io/badge/SymPy-3B5526?style=flat&logo=sympy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37726?style=flat&logo=jupyter&logoColor=white)
+
+</div>
+
+### 📈 Visualização de Dados & Dashboards
+
+<div>
+
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=flat&logo=python&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+
+</div>
 
 ### 🎨 Markup & Styling
 
